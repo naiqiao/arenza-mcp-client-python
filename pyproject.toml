@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "arenza-mcp-client"
+version = "0.1.0"
+description = "Python client for the Arenza MCP server — programmatic access to AI visibility metrics, brand mentions, and GEO opportunities across ChatGPT, Claude, Gemini, Perplexity, Copilot, and Grok."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Arenza", email = "hello@arenza.ai" }]
+keywords = [
+    "arenza",
+    "geo",
+    "generative-engine-optimization",
+    "ai-visibility",
+    "ai-search",
+    "llm-seo",
+    "brand-mention-tracking",
+    "mcp",
+    "model-context-protocol",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "perplexity",
+    "copilot",
+    "grok",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "httpx>=0.25.0",
+    "typing-extensions>=4.5.0; python_version < '3.11'",
+]
+
+[project.urls]
+Homepage = "https://arenza.ai"
+Documentation = "https://arenza.ai/guides"
+Repository = "https://github.com/naiqiao/arenza-mcp-client-python"
+Issues = "https://github.com/naiqiao/arenza-mcp-client-python/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.21", "pytest-httpx>=0.30", "mypy>=1.5", "ruff>=0.1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/arenza_mcp_client"]
